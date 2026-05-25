@@ -1,0 +1,113 @@
+# Dependencies
+node_modules/
+
+# Build
+dist/
+build/
+coverage/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Vite
+.vite/
+
+# React
+*.tsbuildinfo
+
+# VS Code
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+
+# JetBrains
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Windows system folders
+AppData/
+Application Data/
+Local Settings/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Python virtual env
+venv/
+.env/
+
+# Build Python
+dist/
+build/
+*.spec
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Archives
+*.zip
+*.rar
+*.7z
+
+# Office files
+*.xlsx
+*.xls
+*.docx
+*.pptx
+*.pdf
+
+# Images generated locally
+*.png
+*.jpg
+*.jpeg
+*.mov
+*.mp4
+
+# OneDrive
+OneDrive/
+
+# SSH / config
+.ssh/
+.gitconfig
+
+# Package lock (optionnel)
+# package-lock.json
+
+# PM2
+.pm2/
+
+# Cache
+.cache/
+
+# Claude / Copilot / AI tools
+.claude/
+.codex/
+.copilot/
+
+# SOAP UI
+.soapuios/
+default-soapui-workspace.xml
+soapui-settings.xml

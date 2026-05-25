@@ -1,0 +1,33 @@
+#print-view {
+  display: none;
+}
+
+@media print {
+  #app-main {
+    display: none !important;
+  }
+
+  #print-view {
+    display: block !important;
+  }
+
+  body {
+    font-size: 10px;
+    background: #fff;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  @page {
+    size: A3 landscape;
+    margin: 10mm;
+  }
+
+  table {
+    page-break-inside: auto;
+  }
+
+  tr {
+    page-break-inside: avoid;
+  }
+}

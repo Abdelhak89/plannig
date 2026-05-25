@@ -1,0 +1,778 @@
+[
+  {
+    "id": "A-1771497535628",
+    "lancementId": "LS189915",
+    "designation": "1413622038200-1",
+    "machineId": "mF1",
+    "ilotId": "ilot-fraisage",
+    "lancement": {
+      "_raw": {
+        "CodeLancement": "LS189915",
+        "CodeArticle": "1413622038200-1",
+        "Remarque": "RAFALE",
+        "QuantiteLancee": 130,
+        "TpsUnitaireTotal": 0.06634615,
+        "PosteDeCharge": "FCUCN",
+        "Phase": "037",
+        "DatePhase": "2025-12-12T00:00:00.000Z",
+        "TempsPrevu": 517.5,
+        "TempsTermine": 0,
+        "Debug_TpsUnitaireTotal_h": 0.066346,
+        "Debug_QuantiteLancee": 130,
+        "Debug_EstEnDepassement": 0,
+        "IsRafale": 1,
+        "RafalePostes": "COMBI,AJUST,DEGR1,EMERI,PLANA,FCUCN,AJUST,PLIEU,CTRL1,STCND,CTRL1",
+        "OperateurLabel": null,
+        "DispoDepuis": "2026-01-05T22:00:00.000Z",
+        "SourceDate": "POINTAGE",
+        "Statut": "DISPO"
+      },
+      "id": "LS189915",
+      "codeArticle": "1413622038200-1",
+      "designation": "1413622038200-1",
+      "statut": "etagere",
+      "poste": "FCUCN",
+      "phase": "037",
+      "datePhase": "2025-12-12T00:00:00.000Z",
+      "dispoDepuis": "2026-01-05T22:00:00.000Z",
+      "sourceDate": "POINTAGE",
+      "remarque": "RAFALE",
+      "isRafale": true,
+      "rafalePostes": "COMBI,AJUST,DEGR1,EMERI,PLANA,FCUCN,AJUST,PLIEU,CTRL1,STCND,CTRL1",
+      "operateur": "",
+      "tempsPrevu": 517.5,
+      "tempsTermine": 0,
+      "tpsUnitaire": 0.06634615,
+      "qte": 130,
+      "pph": 15.1,
+      "enDepassement": false
+    },
+    "machine": {
+      "id": "mF1",
+      "nom": "Mori",
+      "type": "Centre usinage",
+      "poste": "FCUCN",
+      "disponible": true
+    },
+    "ilot": {
+      "id": "ilot-fraisage",
+      "nom": "Îlot – Fraisage CNC",
+      "couleur": "#8b5cf6",
+      "postesDeCharge": [
+        "FCUCN",
+        "FDRIL",
+        "FDRILM",
+        "FCONV"
+      ],
+      "operateurs": [
+        "Stéphane",
+        "Nathalie",
+        "Mohamed",
+        "Damien",
+        "Sylvain"
+      ],
+      "groupes": [
+        {
+          "id": "g-FCUCN",
+          "nom": "FCUCN",
+          "machines": [
+            {
+              "id": "mF1",
+              "nom": "Mori",
+              "type": "Centre usinage",
+              "poste": "FCUCN",
+              "disponible": true
+            },
+            {
+              "id": "mF2",
+              "nom": "Quaser",
+              "type": "Centre usinage",
+              "poste": "FCUCN",
+              "disponible": true
+            },
+            {
+              "id": "mF3",
+              "nom": "Akira",
+              "type": "Centre usinage",
+              "poste": "FCUCN",
+              "disponible": true
+            }
+          ]
+        },
+        {
+          "id": "g-FDRIL",
+          "nom": "FDRIL / FDRILLM",
+          "machines": [
+            {
+              "id": "mF4",
+              "nom": "Drill 1",
+              "type": "Centre perçage",
+              "poste": "FDRIL",
+              "disponible": true
+            },
+            {
+              "id": "mF5",
+              "nom": "Drill 2",
+              "type": "Centre perçage",
+              "poste": "FDRILM",
+              "disponible": true
+            }
+          ]
+        }
+      ]
+    },
+    "operateurs": [],
+    "dateDebut": "2026-02-19",
+    "notes": "RAFALE",
+    "qty": 130,
+    "pph": 15.1,
+    "dureeMin": 517
+  },
+  {
+    "id": "A-1771497540353",
+    "lancementId": "LS193001",
+    "designation": "1413072142010",
+    "machineId": "mF1",
+    "ilotId": "ilot-fraisage",
+    "lancement": {
+      "_raw": {
+        "CodeLancement": "LS193001",
+        "CodeArticle": "1413072142010",
+        "Remarque": "",
+        "QuantiteLancee": 400,
+        "TpsUnitaireTotal": 0.08455,
+        "PosteDeCharge": "FCUCN",
+        "Phase": "040",
+        "DatePhase": "2026-03-25T00:00:00.000Z",
+        "TempsPrevu": 2029.2,
+        "TempsTermine": 0,
+        "Debug_TpsUnitaireTotal_h": 0.08455,
+        "Debug_QuantiteLancee": 400,
+        "Debug_EstEnDepassement": 0,
+        "IsRafale": 0,
+        "RafalePostes": "STUSI,FCUCN,CTRL1,RESSU,CTRL1",
+        "OperateurLabel": null,
+        "DispoDepuis": "2025-11-05T00:00:00.000Z",
+        "SourceDate": "POINTAGE",
+        "Statut": "DISPO"
+      },
+      "id": "LS193001",
+      "codeArticle": "1413072142010",
+      "designation": "1413072142010",
+      "statut": "etagere",
+      "poste": "FCUCN",
+      "phase": "040",
+      "datePhase": "2026-03-25T00:00:00.000Z",
+      "dispoDepuis": "2025-11-05T00:00:00.000Z",
+      "sourceDate": "POINTAGE",
+      "remarque": "",
+      "isRafale": false,
+      "rafalePostes": "STUSI,FCUCN,CTRL1,RESSU,CTRL1",
+      "operateur": "",
+      "tempsPrevu": 2029.2,
+      "tempsTermine": 0,
+      "tpsUnitaire": 0.08455,
+      "qte": 400,
+      "pph": 11.8,
+      "enDepassement": false
+    },
+    "machine": {
+      "id": "mF1",
+      "nom": "Mori",
+      "type": "Centre usinage",
+      "poste": "FCUCN",
+      "disponible": true
+    },
+    "ilot": {
+      "id": "ilot-fraisage",
+      "nom": "Îlot – Fraisage CNC",
+      "couleur": "#8b5cf6",
+      "postesDeCharge": [
+        "FCUCN",
+        "FDRIL",
+        "FDRILM",
+        "FCONV"
+      ],
+      "operateurs": [
+        "Stéphane",
+        "Nathalie",
+        "Mohamed",
+        "Damien",
+        "Sylvain"
+      ],
+      "groupes": [
+        {
+          "id": "g-FCUCN",
+          "nom": "FCUCN",
+          "machines": [
+            {
+              "id": "mF1",
+              "nom": "Mori",
+              "type": "Centre usinage",
+              "poste": "FCUCN",
+              "disponible": true
+            },
+            {
+              "id": "mF2",
+              "nom": "Quaser",
+              "type": "Centre usinage",
+              "poste": "FCUCN",
+              "disponible": true
+            },
+            {
+              "id": "mF3",
+              "nom": "Akira",
+              "type": "Centre usinage",
+              "poste": "FCUCN",
+              "disponible": true
+            }
+          ]
+        },
+        {
+          "id": "g-FDRIL",
+          "nom": "FDRIL / FDRILLM",
+          "machines": [
+            {
+              "id": "mF4",
+              "nom": "Drill 1",
+              "type": "Centre perçage",
+              "poste": "FDRIL",
+              "disponible": true
+            },
+            {
+              "id": "mF5",
+              "nom": "Drill 2",
+              "type": "Centre perçage",
+              "poste": "FDRILM",
+              "disponible": true
+            }
+          ]
+        }
+      ]
+    },
+    "operateurs": [],
+    "dateDebut": "2026-02-19",
+    "notes": "",
+    "qty": 400,
+    "pph": 11.8,
+    "dureeMin": 2029
+  },
+  {
+    "id": "A-1771497616518",
+    "lancementId": "LS197055",
+    "designation": "540A762652",
+    "machineId": "mF2",
+    "ilotId": "ilot-fraisage",
+    "lancement": {
+      "_raw": {
+        "CodeLancement": "LS197055",
+        "CodeArticle": "540A762652",
+        "Remarque": "RAFALE",
+        "QuantiteLancee": 68,
+        "TpsUnitaireTotal": 0.06205882,
+        "PosteDeCharge": "FCUCN",
+        "Phase": "074",
+        "DatePhase": "2026-02-03T00:00:00.000Z",
+        "TempsPrevu": 253.2,
+        "TempsTermine": 0,
+        "Debug_TpsUnitaireTotal_h": 0.062059,
+        "Debug_QuantiteLancee": 68,
+        "Debug_EstEnDepassement": 0,
+        "IsRafale": 1,
+        "RafalePostes": "COMBI,PERC1,CTRL1,PCOFM,PCOFM,PCOFM,DEGR1,FCUCN,PERC1,EBAV3,CTRL1,STTSU,CTRL1,PLBM1,CHAUD,CTRL1,PERC1,CTRL1,STTSU,CTRL1,PLBM1,CTRL1,CTRL5",
+        "OperateurLabel": null,
+        "DispoDepuis": "2026-02-19T06:18:00.000Z",
+        "SourceDate": "POINTAGE",
+        "Statut": "DISPO"
+      },
+      "id": "LS197055",
+      "codeArticle": "540A762652",
+      "designation": "540A762652",
+      "statut": "etagere",
+      "poste": "FCUCN",
+      "phase": "074",
+      "datePhase": "2026-02-03T00:00:00.000Z",
+      "dispoDepuis": "2026-02-19T06:18:00.000Z",
+      "sourceDate": "POINTAGE",
+      "remarque": "RAFALE",
+      "isRafale": true,
+      "rafalePostes": "COMBI,PERC1,CTRL1,PCOFM,PCOFM,PCOFM,DEGR1,FCUCN,PERC1,EBAV3,CTRL1,STTSU,CTRL1,PLBM1,CHAUD,CTRL1,PERC1,CTRL1,STTSU,CTRL1,PLBM1,CTRL1,CTRL5",
+      "operateur": "",
+      "tempsPrevu": 253.2,
+      "tempsTermine": 0,
+      "tpsUnitaire": 0.06205882,
+      "qte": 68,
+      "pph": 16.1,
+      "enDepassement": false
+    },
+    "machine": {
+      "id": "mF2",
+      "nom": "Quaser",
+      "type": "Centre usinage",
+      "poste": "FCUCN",
+      "disponible": true
+    },
+    "ilot": {
+      "id": "ilot-fraisage",
+      "nom": "Îlot – Fraisage CNC",
+      "couleur": "#8b5cf6",
+      "postesDeCharge": [
+        "FCUCN",
+        "FDRIL",
+        "FDRILM",
+        "FCONV"
+      ],
+      "operateurs": [
+        "Stéphane",
+        "Nathalie",
+        "Mohamed",
+        "Damien",
+        "Sylvain"
+      ],
+      "groupes": [
+        {
+          "id": "g-FCUCN",
+          "nom": "FCUCN",
+          "machines": [
+            {
+              "id": "mF1",
+              "nom": "Mori",
+              "type": "Centre usinage",
+              "poste": "FCUCN",
+              "disponible": true
+            },
+            {
+              "id": "mF2",
+              "nom": "Quaser",
+              "type": "Centre usinage",
+              "poste": "FCUCN",
+              "disponible": true
+            },
+            {
+              "id": "mF3",
+              "nom": "Akira",
+              "type": "Centre usinage",
+              "poste": "FCUCN",
+              "disponible": true
+            }
+          ]
+        },
+        {
+          "id": "g-FDRIL",
+          "nom": "FDRIL / FDRILLM",
+          "machines": [
+            {
+              "id": "mF4",
+              "nom": "Drill 1",
+              "type": "Centre perçage",
+              "poste": "FDRIL",
+              "disponible": true
+            },
+            {
+              "id": "mF5",
+              "nom": "Drill 2",
+              "type": "Centre perçage",
+              "poste": "FDRILM",
+              "disponible": true
+            }
+          ]
+        }
+      ]
+    },
+    "operateurs": [
+      "Stéphane"
+    ],
+    "dateDebut": "2026-02-19",
+    "notes": "RAFALE",
+    "qty": 68,
+    "pph": 16.1,
+    "dureeMin": 253
+  },
+  {
+    "id": "A-1771497627398",
+    "lancementId": "LS188220",
+    "designation": "1413620900020",
+    "machineId": "mF3",
+    "ilotId": "ilot-fraisage",
+    "lancement": {
+      "_raw": {
+        "CodeLancement": "LS188220",
+        "CodeArticle": "1413620900020",
+        "Remarque": "",
+        "QuantiteLancee": 215,
+        "TpsUnitaireTotal": 0.10465116,
+        "PosteDeCharge": "FCUCN",
+        "Phase": "050",
+        "DatePhase": "2025-12-03T00:00:00.000Z",
+        "TempsPrevu": 1350,
+        "TempsTermine": 0,
+        "Debug_TpsUnitaireTotal_h": 0.104651,
+        "Debug_QuantiteLancee": 215,
+        "Debug_EstEnDepassement": 0,
+        "IsRafale": 0,
+        "RafalePostes": "COMBI,AJUST,DEGR1,EMERI,PLANA,PLIEU,FCUCN,DEGR1,CTRL1,STTTH,EBAV3,MARQU,VERIF,CTRL1",
+        "OperateurLabel": null,
+        "DispoDepuis": "2025-12-10T09:30:00.000Z",
+        "SourceDate": "POINTAGE",
+        "Statut": "DISPO"
+      },
+      "id": "LS188220",
+      "codeArticle": "1413620900020",
+      "designation": "1413620900020",
+      "statut": "etagere",
+      "poste": "FCUCN",
+      "phase": "050",
+      "datePhase": "2025-12-03T00:00:00.000Z",
+      "dispoDepuis": "2025-12-10T09:30:00.000Z",
+      "sourceDate": "POINTAGE",
+      "remarque": "",
+      "isRafale": false,
+      "rafalePostes": "COMBI,AJUST,DEGR1,EMERI,PLANA,PLIEU,FCUCN,DEGR1,CTRL1,STTTH,EBAV3,MARQU,VERIF,CTRL1",
+      "operateur": "",
+      "tempsPrevu": 1350,
+      "tempsTermine": 0,
+      "tpsUnitaire": 0.10465116,
+      "qte": 215,
+      "pph": 9.6,
+      "enDepassement": false
+    },
+    "machine": {
+      "id": "mF3",
+      "nom": "Akira",
+      "type": "Centre usinage",
+      "poste": "FCUCN",
+      "disponible": true
+    },
+    "ilot": {
+      "id": "ilot-fraisage",
+      "nom": "Îlot – Fraisage CNC",
+      "couleur": "#8b5cf6",
+      "postesDeCharge": [
+        "FCUCN",
+        "FDRIL",
+        "FDRILM",
+        "FCONV"
+      ],
+      "operateurs": [
+        "Stéphane",
+        "Nathalie",
+        "Mohamed",
+        "Damien",
+        "Sylvain"
+      ],
+      "groupes": [
+        {
+          "id": "g-FCUCN",
+          "nom": "FCUCN",
+          "machines": [
+            {
+              "id": "mF1",
+              "nom": "Mori",
+              "type": "Centre usinage",
+              "poste": "FCUCN",
+              "disponible": true
+            },
+            {
+              "id": "mF2",
+              "nom": "Quaser",
+              "type": "Centre usinage",
+              "poste": "FCUCN",
+              "disponible": true
+            },
+            {
+              "id": "mF3",
+              "nom": "Akira",
+              "type": "Centre usinage",
+              "poste": "FCUCN",
+              "disponible": true
+            }
+          ]
+        },
+        {
+          "id": "g-FDRIL",
+          "nom": "FDRIL / FDRILLM",
+          "machines": [
+            {
+              "id": "mF4",
+              "nom": "Drill 1",
+              "type": "Centre perçage",
+              "poste": "FDRIL",
+              "disponible": true
+            },
+            {
+              "id": "mF5",
+              "nom": "Drill 2",
+              "type": "Centre perçage",
+              "poste": "FDRILM",
+              "disponible": true
+            }
+          ]
+        }
+      ]
+    },
+    "operateurs": [],
+    "dateDebut": "2026-02-19",
+    "notes": "",
+    "qty": 215,
+    "pph": 9.6,
+    "dureeMin": 1350
+  },
+  {
+    "id": "A-1771578664480",
+    "lancementId": "LS185989",
+    "designation": "1474102270",
+    "machineId": "mF5",
+    "ilotId": "ilot-fraisage",
+    "lancement": {
+      "_raw": {
+        "CodeLancement": "LS185989",
+        "CodeArticle": "1474102270",
+        "Remarque": "DEROGATION acceptée : PV 300351854 pour cote de 24",
+        "QuantiteLancee": 300,
+        "TpsUnitaireTotal": 0.0325,
+        "PosteDeCharge": "FDRIL",
+        "Phase": "040",
+        "DatePhase": "2025-08-25T00:00:00.000Z",
+        "TempsPrevu": 585,
+        "TempsTermine": 0,
+        "Debug_TpsUnitaireTotal_h": 0.0325,
+        "Debug_QuantiteLancee": 300,
+        "Debug_EstEnDepassement": 0,
+        "IsRafale": 0,
+        "RafalePostes": "CISAI,PBLIS,EBAV2,FDRIL,CTRL1,EMBA1",
+        "OperateurLabel": "RIGOLLET Nathalie",
+        "DispoDepuis": null,
+        "SourceDate": null,
+        "Statut": "ACTIF"
+      },
+      "id": "LS185989",
+      "codeArticle": "1474102270",
+      "designation": "1474102270",
+      "statut": "encours",
+      "poste": "FDRIL",
+      "phase": "040",
+      "datePhase": "2025-08-25T00:00:00.000Z",
+      "dispoDepuis": null,
+      "sourceDate": "",
+      "remarque": "DEROGATION acceptée : PV 300351854 pour cote de 24",
+      "isRafale": false,
+      "rafalePostes": "CISAI,PBLIS,EBAV2,FDRIL,CTRL1,EMBA1",
+      "operateur": "RIGOLLET Nathalie",
+      "tempsPrevu": 585,
+      "tempsTermine": 0,
+      "tpsUnitaire": 0.0325,
+      "qte": 300,
+      "pph": 30.8,
+      "enDepassement": false
+    },
+    "machine": {
+      "id": "mF5",
+      "nom": "Drill 2",
+      "type": "Centre perçage",
+      "poste": "FDRILM",
+      "disponible": true
+    },
+    "ilot": {
+      "id": "ilot-fraisage",
+      "nom": "Îlot – Fraisage CNC",
+      "couleur": "#8b5cf6",
+      "postesDeCharge": [
+        "FCUCN",
+        "FDRIL",
+        "FDRILM",
+        "FCONV"
+      ],
+      "operateurs": [
+        "Stéphane",
+        "Nathalie",
+        "Mohamed",
+        "Damien",
+        "Sylvain"
+      ],
+      "groupes": [
+        {
+          "id": "g-FCUCN",
+          "nom": "FCUCN",
+          "machines": [
+            {
+              "id": "mF1",
+              "nom": "Mori",
+              "type": "Centre usinage",
+              "poste": "FCUCN",
+              "disponible": true
+            },
+            {
+              "id": "mF2",
+              "nom": "Quaser",
+              "type": "Centre usinage",
+              "poste": "FCUCN",
+              "disponible": true
+            },
+            {
+              "id": "mF3",
+              "nom": "Akira",
+              "type": "Centre usinage",
+              "poste": "FCUCN",
+              "disponible": true
+            }
+          ]
+        },
+        {
+          "id": "g-FDRIL",
+          "nom": "FDRIL / FDRILLM",
+          "machines": [
+            {
+              "id": "mF4",
+              "nom": "Drill 1",
+              "type": "Centre perçage",
+              "poste": "FDRIL",
+              "disponible": true
+            },
+            {
+              "id": "mF5",
+              "nom": "Drill 2",
+              "type": "Centre perçage",
+              "poste": "FDRILM",
+              "disponible": true
+            }
+          ]
+        }
+      ]
+    },
+    "operateurs": [],
+    "dateDebut": "2026-02-20",
+    "notes": "DEROGATION acceptée : PV 300351854 pour cote de 24",
+    "qty": 300,
+    "pph": 30.8,
+    "dureeMin": 585
+  },
+  {
+    "id": "A-1771578669381",
+    "lancementId": "LS181613",
+    "designation": "1413641825010",
+    "machineId": "mF5",
+    "ilotId": "ilot-fraisage",
+    "lancement": {
+      "_raw": {
+        "CodeLancement": "LS181613",
+        "CodeArticle": "1413641825010",
+        "Remarque": "",
+        "QuantiteLancee": 17,
+        "TpsUnitaireTotal": 0.27941176,
+        "PosteDeCharge": "FCUCN",
+        "Phase": "130",
+        "DatePhase": "2025-12-09T00:00:00.000Z",
+        "TempsPrevu": 285,
+        "TempsTermine": 186.76,
+        "Debug_TpsUnitaireTotal_h": 0.279412,
+        "Debug_QuantiteLancee": 17,
+        "Debug_EstEnDepassement": 0,
+        "IsRafale": 0,
+        "RafalePostes": "STSAB,SOARC,CTRL1,CHAUD,DEGR1,RESSU,CTRL1,STTTH,CTRL1,STCND,CTRL1,FCUCN,AJUST,CHAUD,CTRL1,STCND,EBAV1,STCND,MARQU,DEGR1,PLBM1,CTRL1,PLBM1,CTRL1,VERIF",
+        "OperateurLabel": "BOUGENEAUX Stéphane",
+        "DispoDepuis": null,
+        "SourceDate": null,
+        "Statut": "ACTIF"
+      },
+      "id": "LS181613",
+      "codeArticle": "1413641825010",
+      "designation": "1413641825010",
+      "statut": "encours",
+      "poste": "FCUCN",
+      "phase": "130",
+      "datePhase": "2025-12-09T00:00:00.000Z",
+      "dispoDepuis": null,
+      "sourceDate": "",
+      "remarque": "",
+      "isRafale": false,
+      "rafalePostes": "STSAB,SOARC,CTRL1,CHAUD,DEGR1,RESSU,CTRL1,STTTH,CTRL1,STCND,CTRL1,FCUCN,AJUST,CHAUD,CTRL1,STCND,EBAV1,STCND,MARQU,DEGR1,PLBM1,CTRL1,PLBM1,CTRL1,VERIF",
+      "operateur": "BOUGENEAUX Stéphane",
+      "tempsPrevu": 285,
+      "tempsTermine": 186.76,
+      "tpsUnitaire": 0.27941176,
+      "qte": 17,
+      "pph": 3.6,
+      "enDepassement": false
+    },
+    "machine": {
+      "id": "mF5",
+      "nom": "Drill 2",
+      "type": "Centre perçage",
+      "poste": "FDRILM",
+      "disponible": true
+    },
+    "ilot": {
+      "id": "ilot-fraisage",
+      "nom": "Îlot – Fraisage CNC",
+      "couleur": "#8b5cf6",
+      "postesDeCharge": [
+        "FCUCN",
+        "FDRIL",
+        "FDRILM",
+        "FCONV"
+      ],
+      "operateurs": [
+        "Stéphane",
+        "Nathalie",
+        "Mohamed",
+        "Damien",
+        "Sylvain"
+      ],
+      "groupes": [
+        {
+          "id": "g-FCUCN",
+          "nom": "FCUCN",
+          "machines": [
+            {
+              "id": "mF1",
+              "nom": "Mori",
+              "type": "Centre usinage",
+              "poste": "FCUCN",
+              "disponible": true
+            },
+            {
+              "id": "mF2",
+              "nom": "Quaser",
+              "type": "Centre usinage",
+              "poste": "FCUCN",
+              "disponible": true
+            },
+            {
+              "id": "mF3",
+              "nom": "Akira",
+              "type": "Centre usinage",
+              "poste": "FCUCN",
+              "disponible": true
+            }
+          ]
+        },
+        {
+          "id": "g-FDRIL",
+          "nom": "FDRIL / FDRILLM",
+          "machines": [
+            {
+              "id": "mF4",
+              "nom": "Drill 1",
+              "type": "Centre perçage",
+              "poste": "FDRIL",
+              "disponible": true
+            },
+            {
+              "id": "mF5",
+              "nom": "Drill 2",
+              "type": "Centre perçage",
+              "poste": "FDRILM",
+              "disponible": true
+            }
+          ]
+        }
+      ]
+    },
+    "operateurs": [],
+    "dateDebut": "2026-02-20",
+    "notes": "",
+    "qty": 17,
+    "pph": 3.6,
+    "dureeMin": 285
+  }
+]

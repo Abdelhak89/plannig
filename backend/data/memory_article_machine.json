@@ -1,0 +1,68 @@
+{
+  "1474102270": {
+    "mF5": {
+      "machineId": "mF5",
+      "machineNom": "Drill 2",
+      "poste": "FDRILM",
+      "ilotId": "ilot-fraisage",
+      "ilotNom": "Îlot – Fraisage CNC",
+      "count": 1,
+      "lastSeen": "2026-02-20T09:11:04.519Z"
+    }
+  },
+  "1413622038200-1": {
+    "mF1": {
+      "machineId": "mF1",
+      "machineNom": "Mori",
+      "poste": "FCUCN",
+      "ilotId": "ilot-fraisage",
+      "ilotNom": "Îlot – Fraisage CNC",
+      "count": 1,
+      "lastSeen": "2026-02-19T10:38:55.672Z"
+    }
+  },
+  "1413072142010": {
+    "mF1": {
+      "machineId": "mF1",
+      "machineNom": "Mori",
+      "poste": "FCUCN",
+      "ilotId": "ilot-fraisage",
+      "ilotNom": "Îlot – Fraisage CNC",
+      "count": 1,
+      "lastSeen": "2026-02-19T10:39:00.395Z"
+    }
+  },
+  "540A762652": {
+    "mF2": {
+      "machineId": "mF2",
+      "machineNom": "Quaser",
+      "poste": "FCUCN",
+      "ilotId": "ilot-fraisage",
+      "ilotNom": "Îlot – Fraisage CNC",
+      "count": 1,
+      "lastSeen": "2026-02-19T10:40:16.569Z"
+    }
+  },
+  "1413620900020": {
+    "mF3": {
+      "machineId": "mF3",
+      "machineNom": "Akira",
+      "poste": "FCUCN",
+      "ilotId": "ilot-fraisage",
+      "ilotNom": "Îlot – Fraisage CNC",
+      "count": 1,
+      "lastSeen": "2026-02-19T10:40:27.447Z"
+    }
+  },
+  "1413641825010": {
+    "mF5": {
+      "machineId": "mF5",
+      "machineNom": "Drill 2",
+      "poste": "FDRILM",
+      "ilotId": "ilot-fraisage",
+      "ilotNom": "Îlot – Fraisage CNC",
+      "count": 1,
+      "lastSeen": "2026-02-20T09:11:09.438Z"
+    }
+  }
+}

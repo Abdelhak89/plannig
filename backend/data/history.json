@@ -1,0 +1,56 @@
+[
+  {
+    "type": "SUPPRESSION",
+    "lancementId": "LS191610",
+    "designation": "14292D11700",
+    "ts": "2026-02-19T10:37:37.540Z"
+  },
+  {
+    "type": "SUPPRESSION",
+    "lancementId": "LS190754",
+    "designation": "3934372116",
+    "ts": "2026-02-19T10:37:34.701Z"
+  },
+  {
+    "type": "SUPPRESSION",
+    "lancementId": "LS185989",
+    "designation": "1474102270",
+    "ts": "2026-02-19T10:37:33.846Z"
+  },
+  {
+    "type": "SUPPRESSION",
+    "lancementId": "LS197055",
+    "designation": "540A762652",
+    "ts": "2026-02-19T10:37:32.971Z"
+  },
+  {
+    "type": "SUPPRESSION",
+    "lancementId": "LS196664",
+    "designation": "393UD1005",
+    "ts": "2026-02-19T10:37:32.001Z"
+  },
+  {
+    "type": "SUPPRESSION",
+    "lancementId": "LS181613",
+    "designation": "1413641825010",
+    "ts": "2026-02-19T10:20:38.435Z"
+  },
+  {
+    "type": "SUPPRESSION",
+    "lancementId": "LS190695",
+    "designation": "214A2000S069-02",
+    "ts": "2026-02-19T10:20:36.292Z"
+  },
+  {
+    "type": "SUPPRESSION",
+    "lancementId": "LS189915",
+    "designation": "1413622038200-1",
+    "ts": "2026-02-19T10:20:34.481Z"
+  },
+  {
+    "type": "SUPPRESSION",
+    "lancementId": "LS185989",
+    "designation": "1474102270",
+    "ts": "2026-02-19T07:53:37.306Z"
+  }
+]
